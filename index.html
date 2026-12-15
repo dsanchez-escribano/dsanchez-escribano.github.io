@@ -53,7 +53,7 @@
                     <p class="line"><span class="ps">~ $</span> cat rol.txt</p>
                     <p class="out">Desarrollador full-stack. Back-end con Java y Spring Boot, front-end con React, y producto con IA y agentes. A Coruña, Galicia.</p>
                     <p class="line"><span class="ps">~ $</span> cat ahora.md</p>
-                    <p class="out"><span class="ok">●</span> Terminando el Máster en Ingeniería Informática (TFM en febrero de 2027).<br><span class="ok">●</span> Disponible para incorporarme ya.</p>
+                    <p class="out"><span class="ok">●</span> Terminando el Máster con Armairo, un armario virtual con IA generativa (defensa en febrero de 2027).<br><span class="ok">●</span> Disponible para incorporarme ya.</p>
                     <p class="line"><span class="ps">~ $</span> <span class="cursor"></span></p>
                 </div>
             </div>
@@ -163,6 +163,30 @@
 
             <article class="featured">
                 <div class="featured-head">
+                    <p class="kicker">Trabajo Fin de Máster <span class="live-dot" aria-hidden="true"></span> en curso</p>
+                    <h3>Armairo</h3>
+                    <p>Plataforma web de armario virtual inteligente: digitaliza tu ropa, la organiza en varios armarios según dónde esté y te recomienda qué ponerte con inteligencia artificial generativa. Lo defiendo en febrero de 2027.</p>
+                    <ul>
+                        <li>Varios armarios por ubicación (piso de estudiante, casa familiar) con traslado de prendas entre ellos.</li>
+                        <li>Descripción automática de cada prenda a partir de su foto y visualización del outfit sobre un maniquí, con Gemini en Vertex AI.</li>
+                        <li>Motor de recomendación híbrido: filtra tus prendas, tiene en cuenta ocasión, tiempo (Open-Meteo) e historial de uso, valida la propuesta de la IA y tiene una alternativa propia si el servicio falla.</li>
+                        <li>Planificador de viajes día a día con maleta limitada, registro de uso y fotos cifradas por usuario conforme al RGPD.</li>
+                    </ul>
+                    <p class="tags"><span>Java 21</span><span>Spring Boot</span><span>OAuth2</span><span>React 19</span><span>Redux Toolkit</span><span>PostgreSQL</span><span>Vertex AI</span><span>Gemini</span><span>Docker</span></p>
+                </div>
+                <div class="gallery">
+                    <img class="gal-main" src="img/proyectos/armairo-recomendar.jpg" alt="Armairo: recomendación de outfit con la previsión del tiempo y el conjunto sobre un maniquí" width="1200" height="668">
+                    <div class="thumbs" role="group" aria-label="Pantallas de Armairo">
+                        <button class="thumb on" data-src="img/proyectos/armairo-recomendar.jpg" data-alt="Armairo: recomendación de outfit con la previsión del tiempo y el conjunto sobre un maniquí" aria-pressed="true">Recomendación</button>
+                        <button class="thumb" data-src="img/proyectos/armairo-armarios.jpg" data-alt="Armairo: armarios por ubicación con prendas descritas automáticamente" aria-pressed="false">Armarios</button>
+                        <button class="thumb" data-src="img/proyectos/armairo-viaje.jpg" data-alt="Armairo: planificador de viaje día a día con la maleta" aria-pressed="false">Viajes</button>
+                    </div>
+                    <p class="note">Recreación de la interfaz a partir del diseño del proyecto, que está en desarrollo.</p>
+                </div>
+            </article>
+
+            <article class="featured">
+                <div class="featured-head">
                     <p class="kicker">Trabajo Fin de Grado</p>
                     <h3>CaravaningOU</h3>
                     <p>Plataforma web para alquilar caravanas: los clientes buscan por fechas y capacidad, ven el precio de cada día en un calendario y reservan; el administrador aprueba o cancela las reservas y gestiona caravanas y tarifas.</p>
@@ -174,7 +198,7 @@
                     <p class="tags"><span>Java 17</span><span>Spring Boot 3</span><span>Spring Security</span><span>JWT</span><span>React 19</span><span>Redux</span><span>Bootstrap</span></p>
                 </div>
                 <div class="gallery">
-                    <img id="gal-main" src="img/proyectos/caravaningou-busqueda.jpg" alt="CaravaningOU: búsqueda de caravanas por fechas y capacidad" width="1200" height="574">
+                    <img class="gal-main" src="img/proyectos/caravaningou-busqueda.jpg" alt="CaravaningOU: búsqueda de caravanas por fechas y capacidad" width="1200" height="574">
                     <div class="thumbs" role="group" aria-label="Pantallas de CaravaningOU">
                         <button class="thumb on" data-src="img/proyectos/caravaningou-busqueda.jpg" data-alt="CaravaningOU: búsqueda de caravanas por fechas y capacidad" aria-pressed="true">Búsqueda</button>
                         <button class="thumb" data-src="img/proyectos/caravaningou-ficha.jpg" data-alt="CaravaningOU: ficha de una caravana con calendario de precios" aria-pressed="false">Ficha y calendario</button>
@@ -184,13 +208,6 @@
                 </div>
             </article>
 
-            <article class="featured featured-tfm">
-                <div class="featured-head">
-                    <p class="kicker">Trabajo Fin de Máster <span class="live-dot" aria-hidden="true"></span> en curso</p>
-                    <h3>Armairo</h3>
-                    <p>Mi Trabajo Fin de Máster en Ingeniería Informática, que defiendo en febrero de 2027.</p>
-                </div>
-            </article>
 
             <h3 class="more-title">Otros proyectos</h3>
             <div class="work">

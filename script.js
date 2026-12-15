@@ -85,15 +85,18 @@ setInterval(tick, 30000);
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Galería del TFG
-const galMain = document.getElementById('gal-main');
-document.querySelectorAll('.thumb').forEach(btn => {
-    btn.addEventListener('click', () => {
-        galMain.src = btn.dataset.src;
-        galMain.alt = btn.dataset.alt;
-        document.querySelectorAll('.thumb').forEach(b => {
-            b.classList.toggle('on', b === btn);
-            b.setAttribute('aria-pressed', String(b === btn));
+// Galerías de TFG y TFM
+document.querySelectorAll('.gallery').forEach(gallery => {
+    const main = gallery.querySelector('.gal-main');
+    const thumbs = gallery.querySelectorAll('.thumb');
+    thumbs.forEach(btn => {
+        btn.addEventListener('click', () => {
+            main.src = btn.dataset.src;
+            main.alt = btn.dataset.alt;
+            thumbs.forEach(b => {
+                b.classList.toggle('on', b === btn);
+                b.setAttribute('aria-pressed', String(b === btn));
+            });
         });
     });
 });
