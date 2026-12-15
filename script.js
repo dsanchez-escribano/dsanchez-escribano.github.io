@@ -84,3 +84,16 @@ tick();
 setInterval(tick, 30000);
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Galería del TFG
+const galMain = document.getElementById('gal-main');
+document.querySelectorAll('.thumb').forEach(btn => {
+    btn.addEventListener('click', () => {
+        galMain.src = btn.dataset.src;
+        galMain.alt = btn.dataset.alt;
+        document.querySelectorAll('.thumb').forEach(b => {
+            b.classList.toggle('on', b === btn);
+            b.setAttribute('aria-pressed', String(b === btn));
+        });
+    });
+});

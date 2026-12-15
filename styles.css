@@ -375,3 +375,49 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     .cursor, .pin-ring, .work-detail { animation: none; }
 }
 .map-label { font-family: var(--mono); font-size: 8px; fill: var(--muted); }
+
+/* Proyectos destacados: TFG y TFM */
+.featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: start;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    margin-bottom: 1.25rem;
+}
+.featured-tfm { grid-template-columns: 1fr; }
+.kicker { display: flex; align-items: center; gap: 0.5rem; font-family: var(--mono); font-size: 0.8rem; color: var(--muted); margin-bottom: 0.4rem; }
+.live-dot { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.18); }
+.featured h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 600; letter-spacing: -0.03em; margin-bottom: 0.6rem; }
+.featured-head > p { color: var(--muted); max-width: 60ch; }
+.featured-head ul { color: var(--muted); margin: 0.9rem 0 0 1.1rem; }
+.featured-head ul li { margin-bottom: 0.35rem; }
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #fff;
+}
+.thumbs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.8rem; }
+.thumb {
+    font-size: 0.85rem;
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.3rem 0.85rem;
+    transition: color 0.15s, border-color 0.15s, background-color 0.15s;
+}
+.thumb:hover { color: var(--text); }
+.thumb.on { color: var(--text); border-color: var(--dim); background: var(--surface-2); }
+.note { margin-top: 0.6rem; font-size: 0.78rem; color: var(--dim); }
+
+.more-title { font-size: 1.15rem; font-weight: 600; margin: clamp(2.5rem, 5vw, 3.5rem) 0 1.25rem; }
+.work-detail { padding-top: 0.2rem; }
+
+@media (max-width: 860px) {
+    .featured { grid-template-columns: 1fr; }
+}

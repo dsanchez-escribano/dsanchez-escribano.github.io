@@ -137,7 +137,7 @@
                         <p class="role">Universidade da Coruña</p>
                         <p class="dates">2025 – 2027</p>
                     </div>
-                    <p>Solo me queda el TFM, que defiendo en febrero de 2027.</p>
+                    <p>Trabajo Fin de Máster: Armairo, con defensa en febrero de 2027.</p>
                 </li>
                 <li>
                     <span class="mark" aria-hidden="true"></span>
@@ -146,6 +146,7 @@
                         <p class="role">Universidade da Coruña, Ingeniería del Software</p>
                         <p class="dates">2021 – 2025</p>
                     </div>
+                    <p>Trabajo Fin de Grado: CaravaningOU, plataforma de reserva de caravanas.</p>
                 </li>
             </ol>
             <ul class="certs">
@@ -156,76 +157,101 @@
             </ul>
         </section>
 
-        <!-- 04 Proyectos: lista + detalle -->
+        <!-- 04 Proyectos -->
         <section class="sec" id="proyectos">
             <h2><span class="n">04</span>Proyectos</h2>
+
+            <article class="featured">
+                <div class="featured-head">
+                    <p class="kicker">Trabajo Fin de Grado</p>
+                    <h3>CaravaningOU</h3>
+                    <p>Plataforma web para alquilar caravanas: los clientes buscan por fechas y capacidad, ven el precio de cada día en un calendario y reservan; el administrador aprueba o cancela las reservas y gestiona caravanas y tarifas.</p>
+                    <ul>
+                        <li>Calendario con precio por día, días ocupados bloqueados y cálculo del total al elegir fechas.</li>
+                        <li>Flujo de reserva con aprobación del administrador y notificaciones al usuario.</li>
+                        <li>Gestión de caravanas, temporadas de precios y perfiles, con envío de correos.</li>
+                    </ul>
+                    <p class="tags"><span>Java 17</span><span>Spring Boot 3</span><span>Spring Security</span><span>JWT</span><span>React 19</span><span>Redux</span><span>Bootstrap</span></p>
+                </div>
+                <div class="gallery">
+                    <img id="gal-main" src="img/proyectos/caravaningou-busqueda.jpg" alt="CaravaningOU: búsqueda de caravanas por fechas y capacidad" width="1200" height="574">
+                    <div class="thumbs" role="group" aria-label="Pantallas de CaravaningOU">
+                        <button class="thumb on" data-src="img/proyectos/caravaningou-busqueda.jpg" data-alt="CaravaningOU: búsqueda de caravanas por fechas y capacidad" aria-pressed="true">Búsqueda</button>
+                        <button class="thumb" data-src="img/proyectos/caravaningou-ficha.jpg" data-alt="CaravaningOU: ficha de una caravana con calendario de precios" aria-pressed="false">Ficha y calendario</button>
+                        <button class="thumb" data-src="img/proyectos/caravaningou-admin.jpg" data-alt="CaravaningOU: panel de gestión de reservas del administrador" aria-pressed="false">Gestión de reservas</button>
+                    </div>
+                    <p class="note">Recreación de la interfaz a partir del código del proyecto.</p>
+                </div>
+            </article>
+
+            <article class="featured featured-tfm">
+                <div class="featured-head">
+                    <p class="kicker">Trabajo Fin de Máster <span class="live-dot" aria-hidden="true"></span> en curso</p>
+                    <h3>Armairo</h3>
+                    <p>Mi Trabajo Fin de Máster en Ingeniería Informática, que defiendo en febrero de 2027.</p>
+                </div>
+            </article>
+
+            <h3 class="more-title">Otros proyectos</h3>
             <div class="work">
-                <div class="work-list" role="tablist" aria-label="Proyectos" aria-orientation="vertical">
-                    <button role="tab" id="t-pa" aria-controls="p-pa" aria-selected="true"><span class="n">01</span>Plataforma de eventos deportivos</button>
-                    <button role="tab" id="t-isd" aria-controls="p-isd" aria-selected="false" tabindex="-1"><span class="n">02</span>Venta de entradas para partidos</button>
-                    <button role="tab" id="t-red" aria-controls="p-red" aria-selected="false" tabindex="-1"><span class="n">03</span>API de una red social</button>
-                    <button role="tab" id="t-blog" aria-controls="p-blog" aria-selected="false" tabindex="-1"><span class="n">04</span>API de un blog</button>
-                    <button role="tab" id="t-bda" aria-controls="p-bda" aria-selected="false" tabindex="-1"><span class="n">05</span>Aplicación sobre PostgreSQL</button>
+                <div class="work-list" role="tablist" aria-label="Otros proyectos" aria-orientation="vertical">
+                    <button role="tab" id="t-sub" aria-controls="p-sub" aria-selected="true"><span class="n">01</span>Subasteiro</button>
+                    <button role="tab" id="t-pa" aria-controls="p-pa" aria-selected="false" tabindex="-1"><span class="n">02</span>Plataforma de eventos deportivos</button>
+                    <button role="tab" id="t-vol" aria-controls="p-vol" aria-selected="false" tabindex="-1"><span class="n">03</span>Volley Pro Fantasy</button>
+                    <button role="tab" id="t-task" aria-controls="p-task" aria-selected="false" tabindex="-1"><span class="n">04</span>Gestor de tareas colaborativo</button>
+                    <button role="tab" id="t-isd" aria-controls="p-isd" aria-selected="false" tabindex="-1"><span class="n">05</span>Venta de entradas para partidos</button>
+                    <button role="tab" id="t-red" aria-controls="p-red" aria-selected="false" tabindex="-1"><span class="n">06</span>API de una red social</button>
+                    <button role="tab" id="t-blog" aria-controls="p-blog" aria-selected="false" tabindex="-1"><span class="n">07</span>API de un blog</button>
                 </div>
 
-                <article class="work-detail" role="tabpanel" id="p-pa" aria-labelledby="t-pa">
-                    <img src="img/proyectos/pa-2324.jpg" alt="Fragmento del controlador de eventos del proyecto" width="640" height="360" loading="lazy">
+                <article class="work-detail" role="tabpanel" id="p-sub" aria-labelledby="t-sub">
+                    <h3>Subasteiro</h3>
+                    <p>Agregador de subastas públicas españolas: recoge las del BOE y la Seguridad Social, las normaliza y las muestra en un buscador con mapa.</p>
+                    <ul><li>Conectores que descubren, descargan, analizan y normalizan cada subasta, y registran sus cambios (precio, fechas, suspensión, cierre).</li><li>Enriquecimiento de los inmuebles con datos del Catastro.</li><li>API de lectura con FastAPI y web de consulta en Next.js con mapa.</li><li>Todo en contenedores: PostgreSQL con PostGIS, Redis con colas de trabajos, MinIO y despliegue con HTTPS.</li></ul>
+                    <p class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>PostGIS</span><span>Redis</span><span>Next.js</span><span>Docker</span></p>
+                    <a class="ext" href="https://github.com/dsanchez-escribano/subasteiro" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                </article>
+                <article class="work-detail" role="tabpanel" id="p-pa" aria-labelledby="t-pa" hidden>
                     <h3>Plataforma de eventos deportivos</h3>
                     <p>Aplicación web completa para buscar eventos deportivos y apuntarse a ellos.</p>
-                    <ul>
-                        <li>Búsqueda de eventos por provincia, tipo y rango de fechas, con paginación.</li>
-                        <li>Inscripción con tarjeta, entrega de dorsal y valoración posterior.</li>
-                        <li>Back-end en capas con Spring Boot y front-end en React con Redux.</li>
-                    </ul>
+                    <ul><li>Búsqueda de eventos por provincia, tipo y rango de fechas, con paginación.</li><li>Inscripción con tarjeta, entrega de dorsal y valoración posterior.</li><li>Back-end en capas con Spring Boot y front-end en React con Redux.</li></ul>
                     <p class="tags"><span>Java 17</span><span>Spring Boot</span><span>React</span><span>Redux</span><span>MySQL</span></p>
                     <a class="ext" href="https://github.com/dsanchez-escribano/PA-2324" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
                 </article>
+                <article class="work-detail" role="tabpanel" id="p-vol" aria-labelledby="t-vol" hidden>
+                    <h3>Volley Pro Fantasy</h3>
+                    <p>Liga fantasy de voleibol: los usuarios crean ligas, fichan jugadores y compiten con sus alineaciones.</p>
+                    <ul><li>Ligas privadas con participantes, mercado de jugadores y subastas.</li><li>Alineaciones por jornada y notificaciones para los usuarios.</li><li>API con Spring Boot y seguridad con JWT, y front-end en React con Redux.</li></ul>
+                    <p class="tags"><span>Java 17</span><span>Spring Boot</span><span>JWT</span><span>React</span><span>Redux</span></p>
+                    <a class="ext" href="https://github.com/dsanchez-escribano/FD-2425" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                </article>
+                <article class="work-detail" role="tabpanel" id="p-task" aria-labelledby="t-task" hidden>
+                    <h3>Gestor de tareas colaborativo</h3>
+                    <p>Aplicación tipo Trello con tableros, listas, tareas y comentarios, construida de principio a fin con un agente de IA (GitHub Copilot).</p>
+                    <ul><li>Autenticación con JWT y Spring Security.</li><li>Modelo de datos con JPA, migraciones con Flyway y documentación con Swagger.</li><li>Front-end en React con TypeScript, Vite y Tailwind.</li></ul>
+                    <p class="tags"><span>Spring Boot</span><span>PostgreSQL</span><span>React</span><span>TypeScript</span><span>Agentes de IA</span></p>
+                    <a class="ext" href="https://github.com/dsanchez-escribano/taskmanager-app" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                </article>
                 <article class="work-detail" role="tabpanel" id="p-isd" aria-labelledby="t-isd" hidden>
-                    <img src="img/proyectos/isd-2024.jpg" alt="Fragmento de la interfaz del servicio de partidos" width="640" height="360" loading="lazy">
                     <h3>Venta de entradas para partidos</h3>
                     <p>Servicio web en capas para publicar partidos, vender entradas y validarlas en la recogida.</p>
-                    <ul>
-                        <li>Alta y búsqueda de partidos por fechas, compra de entradas y consulta por email.</li>
-                        <li>Validación de tarjeta y control de entradas máximas y ya recogidas.</li>
-                        <li>Cliente intercambiable entre REST y Thrift.</li>
-                    </ul>
+                    <ul><li>Alta y búsqueda de partidos por fechas, compra de entradas y consulta por email.</li><li>Validación de tarjeta y control de entradas máximas y ya recogidas.</li><li>Cliente intercambiable entre REST y Thrift.</li></ul>
                     <p class="tags"><span>Java</span><span>REST</span><span>Thrift</span><span>Maven</span></p>
                     <a class="ext" href="https://github.com/dsanchez-escribano/isd-2024" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
                 </article>
                 <article class="work-detail" role="tabpanel" id="p-red" aria-labelledby="t-red" hidden>
-                    <img src="img/proyectos/api-rest-node-redsocial.jpg" alt="Fragmento de las rutas de usuario de la API" width="640" height="360" loading="lazy">
                     <h3>API de una red social</h3>
                     <p>Back-end de una red social con autenticación y contenido de usuarios.</p>
-                    <ul>
-                        <li>Registro y login con contraseñas cifradas y tokens JWT.</li>
-                        <li>Perfiles, seguidores y publicaciones con paginación.</li>
-                        <li>Subida de avatares con Multer.</li>
-                    </ul>
+                    <ul><li>Registro y login con contraseñas cifradas y tokens JWT.</li><li>Perfiles, seguidores y publicaciones con paginación.</li><li>Subida de avatares.</li></ul>
                     <p class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span></p>
                     <a class="ext" href="https://github.com/dsanchez-escribano/api-rest-node-redSocial" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
                 </article>
                 <article class="work-detail" role="tabpanel" id="p-blog" aria-labelledby="t-blog" hidden>
-                    <img src="img/proyectos/api-rest-node-blog.jpg" alt="Fragmento de las rutas de artículos de la API" width="640" height="360" loading="lazy">
                     <h3>API de un blog</h3>
                     <p>API REST para gestionar los artículos de un blog.</p>
-                    <ul>
-                        <li>Crear, editar, borrar y listar artículos.</li>
-                        <li>Búsqueda por palabra clave.</li>
-                        <li>Subida y servicio de imágenes de cada artículo.</li>
-                    </ul>
-                    <p class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Multer</span></p>
+                    <ul><li>Crear, editar, borrar y listar artículos.</li><li>Búsqueda por palabra clave.</li><li>Subida de imágenes de cada artículo.</li></ul>
+                    <p class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span></p>
                     <a class="ext" href="https://github.com/dsanchez-escribano/api-rest-node-blog" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
-                </article>
-                <article class="work-detail" role="tabpanel" id="p-bda" aria-labelledby="t-bda" hidden>
-                    <img src="img/proyectos/bda_2324.jpg" alt="Fragmento del esquema SQL del proyecto" width="640" height="360" loading="lazy">
-                    <h3>Aplicación sobre PostgreSQL</h3>
-                    <p>Programa en Python conectado a una base de datos PostgreSQL de usuarios, estudios y películas.</p>
-                    <ul>
-                        <li>Esquema relacional con claves, restricciones y validaciones.</li>
-                        <li>Operaciones dentro de transacciones y gestión de errores de la base de datos.</li>
-                    </ul>
-                    <p class="tags"><span>Python</span><span>PostgreSQL</span><span>SQL</span></p>
-                    <a class="ext" href="https://github.com/dsanchez-escribano/BDA_2324" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
                 </article>
             </div>
         </section>
