@@ -3,171 +3,266 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#000000">
     <title>Diego Sánchez-Escribano | Desarrollador full-stack</title>
-    <meta name="description" content="Diego Sánchez-Escribano Pérez, desarrollador full-stack especializado en Java, Spring Boot e IA. A Coruña. Incorporación inmediata.">
+    <meta name="description" content="Diego Sánchez-Escribano Pérez, desarrollador full-stack especializado en Java, Spring Boot e IA. A Coruña, Galicia.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <a class="skip" href="#main">Saltar al contenido</a>
 
-    <header class="nav">
-        <a class="brand" href="#top">diego<span>@</span>backend</a>
-        <nav aria-label="Secciones">
-            <a href="#experiencia">/experiencia</a>
-            <a href="#proyectos">/proyectos</a>
-            <a href="#stack">/stack</a>
+    <header class="topbar">
+        <a class="brand" href="#top">Diego Sánchez-Escribano</a>
+        <nav class="links" aria-label="Secciones">
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#experiencia">Experiencia</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#stack">Stack</a>
         </nav>
-        <a class="nav-cta" href="#contacto">Contactar</a>
+        <a class="topbar-cta" href="#contacto">Contacto</a>
+        <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
     </header>
 
+    <div class="menu" id="menu" hidden>
+        <ol>
+            <li><a href="#sobre-mi"><span class="n">01</span>Sobre mí<kbd>1</kbd></a></li>
+            <li><a href="#experiencia"><span class="n">02</span>Experiencia<kbd>2</kbd></a></li>
+            <li><a href="#formacion"><span class="n">03</span>Formación<kbd>3</kbd></a></li>
+            <li><a href="#proyectos"><span class="n">04</span>Proyectos<kbd>4</kbd></a></li>
+            <li><a href="#stack"><span class="n">05</span>Stack<kbd>5</kbd></a></li>
+            <li><a href="#contacto"><span class="n">06</span>Contacto<kbd>6</kbd></a></li>
+        </ol>
+        <p class="menu-foot">Usa las teclas 1–6 para saltar entre secciones.</p>
+    </div>
+
     <main id="main">
-        <!-- Portada -->
+        <!-- Portada: terminal -->
         <section class="hero" id="top">
-            <div class="hero-text">
-                <p class="status"><span class="beacon" aria-hidden="true"></span><span class="status-up">UP</span> Disponible para incorporarme ya</p>
-                <h1 class="name">Diego<br>Sánchez-<br>Escribano</h1>
-                <p class="pitch">Desarrollador full-stack. Construyo APIs sólidas con Java y Spring Boot, interfaces en React y producto con IA y agentes.</p>
-                <div class="hero-actions">
-                    <a class="btn btn-signal" href="Diego_Sanchez-Escribano_Perez_CV.pdf" download="CV_Diego_Sanchez-Escribano.pdf">Descargar CV</a>
-                    <a class="btn btn-ghost" href="mailto:diegoescribano47@gmail.com">Escribirme</a>
+            <div class="term" role="img" aria-label="Terminal con la presentación de Diego: desarrollador full-stack en A Coruña, disponible para incorporarse.">
+                <div class="term-bar">
+                    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="term-title">diego — -zsh</span>
+                </div>
+                <div class="term-body" id="term-body" aria-hidden="true">
+                    <p class="line"><span class="ps">~ $</span> whoami</p>
+                    <p class="out big">Diego Sánchez-Escribano Pérez</p>
+                    <p class="line"><span class="ps">~ $</span> cat rol.txt</p>
+                    <p class="out">Desarrollador full-stack. Back-end con Java y Spring Boot, front-end con React, y producto con IA y agentes. A Coruña, Galicia.</p>
+                    <p class="line"><span class="ps">~ $</span> cat ahora.md</p>
+                    <p class="out"><span class="ok">●</span> Terminando el Máster en Ingeniería Informática (TFM en febrero de 2027).<br><span class="ok">●</span> Disponible para incorporarme ya.</p>
+                    <p class="line"><span class="ps">~ $</span> <span class="cursor"></span></p>
                 </div>
             </div>
-
-            <figure class="api" aria-label="Resumen de mi perfil en formato de respuesta de API">
-                <div class="api-request">
-                    <span class="verb">GET</span>
-                    <span class="path">/api/diego</span>
-                    <span class="code" id="api-code">200 OK</span>
-                </div>
-<pre class="api-body" id="api-body"><code>{
-  <span class="k">"rol"</span>: <span class="s">"Desarrollador full-stack"</span>,
-  <span class="k">"fuerte"</span>: [<span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>, <span class="s">"IA y agentes"</span>],
-  <span class="k">"tambien"</span>: [<span class="s">"React"</span>, <span class="s">"Redux"</span>, <span class="s">"SQL"</span>, <span class="s">"AWS"</span>],
-  <span class="k">"ultimoPuesto"</span>: {
-    <span class="k">"empresa"</span>: <span class="s">"Altia"</span>,
-    <span class="k">"proyecto"</span>: <span class="s">"Migración de una aplicación web"</span>
-  },
-  <span class="k">"formacion"</span>: <span class="s">"Máster en Ingeniería Informática, UDC"</span>,
-  <span class="k">"idiomas"</span>: [<span class="s">"español"</span>, <span class="s">"gallego"</span>, <span class="s">"inglés B2"</span>],
-  <span class="k">"disponible"</span>: <span class="b">true</span>
-}</code></pre>
+            <figure class="portrait">
+                <img src="MiFoto.jpg" alt="Diego Sánchez-Escribano" width="420" height="420">
             </figure>
-        </section>
-
-        <!-- Sobre mí -->
-        <section class="about" id="sobre-mi">
-            <img class="portrait" src="MiFoto.jpg" alt="Diego Sánchez-Escribano" width="320" height="320">
-            <div class="about-text">
-                <h2>Ingeniero de software con mentalidad de back-end y ganas de producto.</h2>
-                <p>Soy Ingeniero Informático por la Universidade da Coruña, especializado en Ingeniería del Software, y estoy terminando el Máster (defiendo el TFM en febrero de 2027).</p>
-                <p>Donde más rindo es en el back-end con Java y Spring Boot: diseñar APIs, modelar datos con JPA y dejar el código documentado para el siguiente. También me muevo cómodo en React y Redux, y llevo tiempo construyendo con IA: chatbots, automatizaciones y agentes.</p>
-                <p>Trabajo bien en equipo, con Scrum o Kanban, y me gusta entender el negocio antes de escribir la primera línea.</p>
+            <div class="hero-actions">
+                <a class="btn primary" href="Diego_Sanchez-Escribano_Perez_CV.pdf" download="CV_Diego_Sanchez-Escribano.pdf">Descargar CV</a>
+                <a class="btn" href="#proyectos">Ver proyectos</a>
             </div>
         </section>
 
-        <!-- Experiencia -->
-        <section class="block" id="experiencia">
-            <h2 class="block-title"><span class="method">GET</span>/experiencia</h2>
+        <!-- 01 Sobre mí -->
+        <section class="sec" id="sobre-mi">
+            <h2><span class="n">01</span>Sobre mí</h2>
+            <div class="about">
+                <div class="about-text">
+                    <p class="lead">Soy ingeniero de software con mentalidad de back-end y ganas de producto.</p>
+                    <p>Me formé en la Universidade da Coruña, especializado en Ingeniería del Software, y estoy terminando el Máster. Donde más rindo es diseñando APIs con Java y Spring Boot, modelando datos con JPA y dejando el código documentado para el siguiente.</p>
+                    <p>También me muevo cómodo en React y Redux, y llevo tiempo construyendo con IA: chatbots, automatizaciones y agentes. Trabajo bien en equipo, con Scrum o Kanban, y me gusta entender el negocio antes de escribir la primera línea.</p>
+                </div>
+                <aside class="place" aria-label="Ubicación">
+                    <svg class="map" viewBox="0 0 200 120" aria-hidden="true">
+                        <defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="currentColor"/></pattern></defs>
+                        <rect width="200" height="120" fill="url(#grid)"/>
+                        <line x1="100" y1="0" x2="100" y2="120" stroke="currentColor" stroke-width="0.6"/>
+                        <line x1="0" y1="60" x2="200" y2="60" stroke="currentColor" stroke-width="0.6"/>
+                        <circle cx="100" cy="60" r="10" class="pin-ring"/>
+                        <circle cx="100" cy="60" r="3.5" class="pin"/>
+                        <text x="108" y="54" class="map-label">A Coruña</text>
+                    </svg>
+                    <dl>
+                        <div><dt>Base</dt><dd>A Coruña, Galicia</dd></div>
+                        <div><dt>Coordenadas</dt><dd>43.3623° N, 8.4115° W</dd></div>
+                        <div><dt>Hora local</dt><dd id="clock">--:--</dd></div>
+                        <div><dt>Modalidad</dt><dd>Presencial, híbrido o remoto</dd></div>
+                    </dl>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 02 Experiencia -->
+        <section class="sec" id="experiencia">
+            <h2><span class="n">02</span>Experiencia</h2>
             <ol class="timeline">
-                <li class="job">
-                    <p class="when"><span class="lvl">INFO</span>2026-10 → 2026-12</p>
-                    <div>
-                        <h3>Altia <span>Desarrollador de software</span></h3>
-                        <p>Migración de una aplicación web heredada a una arquitectura moderna.</p>
-                        <ul>
-                            <li>Desarrollo de una API REST con Java 8 y Spring Boot, documentada con OpenAPI.</li>
-                            <li>Capa de persistencia con JPA y traslado de la lógica de negocio del sistema anterior.</li>
-                        </ul>
+                <li>
+                    <span class="mark live" aria-hidden="true"></span>
+                    <div class="tl-head">
+                        <h3>Altia</h3>
+                        <p class="role">Desarrollador de software, prácticas</p>
+                        <p class="dates">Oct. 2026 – dic. 2026</p>
                     </div>
+                    <p>Migración de una aplicación web heredada a una arquitectura moderna.</p>
+                    <ul>
+                        <li>Desarrollo de una API REST con Java 8 y Spring Boot, documentada con OpenAPI.</li>
+                        <li>Capa de persistencia con JPA y traslado de la lógica de negocio del sistema anterior.</li>
+                    </ul>
+                    <p class="tags"><span>Java</span><span>Spring Boot</span><span>JPA</span><span>OpenAPI</span></p>
                 </li>
-                <li class="job">
-                    <p class="when"><span class="lvl">INFO</span>2023-11</p>
-                    <div>
-                        <h3>CeroByte <span>Desarrollador de IA y chatbots</span></h3>
-                        <p>Chatbots para restaurantes que responden consultas sobre alérgenos y servicios, con IA para automatizar la atención al cliente.</p>
+                <li>
+                    <span class="mark" aria-hidden="true"></span>
+                    <div class="tl-head">
+                        <h3>CeroByte</h3>
+                        <p class="role">Desarrollador de IA y chatbots</p>
+                        <p class="dates">Nov. 2023</p>
                     </div>
-                </li>
-                <li class="job">
-                    <p class="when"><span class="lvl">INFO</span>2021 → 2027</p>
-                    <div>
-                        <h3>Universidade da Coruña <span>Grado y Máster en Ingeniería Informática</span></h3>
-                        <p>Especialidad en Ingeniería del Software. Certificaciones en AWS Cloud Foundations y Scrum &amp; Kanban.</p>
-                    </div>
+                    <p>Chatbots para restaurantes que responden consultas sobre alérgenos y servicios, con IA para automatizar la atención al cliente.</p>
+                    <p class="tags"><span>IA</span><span>NLP</span><span>Chatbots</span></p>
                 </li>
             </ol>
         </section>
 
-        <!-- Proyectos -->
-        <section class="block" id="proyectos">
-            <h2 class="block-title"><span class="method">GET</span>/proyectos</h2>
-            <div class="projects">
-                <article class="project">
-                    <a class="shot" href="https://github.com/dsanchez-escribano/PA-2324" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="img/proyectos/pa-2324.jpg" alt="" loading="lazy" width="640" height="360"></a>
-                    <div class="project-text">
-                        <h3>Plataforma de eventos deportivos</h3>
-                        <p>Aplicación web completa para buscar eventos por provincia, tipo y fecha, inscribirse, recoger el dorsal y valorar la experiencia.</p>
-                        <p class="tech">Java 17, Spring Boot, React, Redux, MySQL</p>
-                        <a class="repo" href="https://github.com/dsanchez-escribano/PA-2324" target="_blank" rel="noopener noreferrer">Ver el código en GitHub</a>
+        <!-- 03 Formación -->
+        <section class="sec" id="formacion">
+            <h2><span class="n">03</span>Formación</h2>
+            <ol class="timeline">
+                <li>
+                    <span class="mark live" aria-hidden="true"></span>
+                    <div class="tl-head">
+                        <h3>Máster en Ingeniería Informática</h3>
+                        <p class="role">Universidade da Coruña</p>
+                        <p class="dates">2025 – 2027</p>
                     </div>
-                </article>
-                <article class="project">
-                    <a class="shot" href="https://github.com/dsanchez-escribano/isd-2024" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="img/proyectos/isd-2024.jpg" alt="" loading="lazy" width="640" height="360"></a>
-                    <div class="project-text">
-                        <h3>Venta de entradas para partidos</h3>
-                        <p>Servicio web en capas para publicar partidos, comprar entradas y validarlas en la recogida, con clientes REST y Thrift intercambiables.</p>
-                        <p class="tech">Java, REST, Thrift, Maven</p>
-                        <a class="repo" href="https://github.com/dsanchez-escribano/isd-2024" target="_blank" rel="noopener noreferrer">Ver el código en GitHub</a>
+                    <p>Solo me queda el TFM, que defiendo en febrero de 2027.</p>
+                </li>
+                <li>
+                    <span class="mark" aria-hidden="true"></span>
+                    <div class="tl-head">
+                        <h3>Grado en Ingeniería Informática</h3>
+                        <p class="role">Universidade da Coruña, Ingeniería del Software</p>
+                        <p class="dates">2021 – 2025</p>
                     </div>
-                </article>
-                <article class="project">
-                    <a class="shot" href="https://github.com/dsanchez-escribano/api-rest-node-redSocial" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="img/proyectos/api-rest-node-redsocial.jpg" alt="" loading="lazy" width="640" height="360"></a>
-                    <div class="project-text">
-                        <h3>API de una red social</h3>
-                        <p>Registro y login con JWT, perfiles, seguidores, publicaciones paginadas y subida de avatares.</p>
-                        <p class="tech">Node.js, Express, MongoDB, JWT</p>
-                        <a class="repo" href="https://github.com/dsanchez-escribano/api-rest-node-redSocial" target="_blank" rel="noopener noreferrer">Ver el código en GitHub</a>
-                    </div>
-                </article>
-                <article class="project">
-                    <a class="shot" href="https://github.com/dsanchez-escribano/api-rest-node-blog" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="img/proyectos/api-rest-node-blog.jpg" alt="" loading="lazy" width="640" height="360"></a>
-                    <div class="project-text">
-                        <h3>API de un blog</h3>
-                        <p>Crear, editar, borrar, listar y buscar artículos por palabra clave, con subida de imágenes.</p>
-                        <p class="tech">Node.js, Express, MongoDB, Multer</p>
-                        <a class="repo" href="https://github.com/dsanchez-escribano/api-rest-node-blog" target="_blank" rel="noopener noreferrer">Ver el código en GitHub</a>
-                    </div>
-                </article>
-            </div>
-            <p class="more">Más proyectos, incluida una aplicación en Python sobre PostgreSQL, en <a href="https://github.com/dsanchez-escribano" target="_blank" rel="noopener noreferrer">github.com/dsanchez-escribano</a>.</p>
+                </li>
+            </ol>
+            <ul class="certs">
+                <li>AWS Cloud Foundations <span>Amazon Web Services, 2025</span></li>
+                <li>Scrum &amp; Kanban Essentials <span>SCRUMstudy, 2025</span></li>
+                <li>Inteligencia Artificial y Productividad <span>Google, 2024</span></li>
+                <li>Introducción a la Ciencia de Datos <span>IE University, 2024</span></li>
+            </ul>
         </section>
 
-        <!-- Stack -->
-        <section class="block" id="stack">
-            <h2 class="block-title"><span class="method">GET</span>/stack</h2>
+        <!-- 04 Proyectos: lista + detalle -->
+        <section class="sec" id="proyectos">
+            <h2><span class="n">04</span>Proyectos</h2>
+            <div class="work">
+                <div class="work-list" role="tablist" aria-label="Proyectos" aria-orientation="vertical">
+                    <button role="tab" id="t-pa" aria-controls="p-pa" aria-selected="true"><span class="n">01</span>Plataforma de eventos deportivos</button>
+                    <button role="tab" id="t-isd" aria-controls="p-isd" aria-selected="false" tabindex="-1"><span class="n">02</span>Venta de entradas para partidos</button>
+                    <button role="tab" id="t-red" aria-controls="p-red" aria-selected="false" tabindex="-1"><span class="n">03</span>API de una red social</button>
+                    <button role="tab" id="t-blog" aria-controls="p-blog" aria-selected="false" tabindex="-1"><span class="n">04</span>API de un blog</button>
+                    <button role="tab" id="t-bda" aria-controls="p-bda" aria-selected="false" tabindex="-1"><span class="n">05</span>Aplicación sobre PostgreSQL</button>
+                </div>
+
+                <article class="work-detail" role="tabpanel" id="p-pa" aria-labelledby="t-pa">
+                    <img src="img/proyectos/pa-2324.jpg" alt="Fragmento del controlador de eventos del proyecto" width="640" height="360" loading="lazy">
+                    <h3>Plataforma de eventos deportivos</h3>
+                    <p>Aplicación web completa para buscar eventos deportivos y apuntarse a ellos.</p>
+                    <ul>
+                        <li>Búsqueda de eventos por provincia, tipo y rango de fechas, con paginación.</li>
+                        <li>Inscripción con tarjeta, entrega de dorsal y valoración posterior.</li>
+                        <li>Back-end en capas con Spring Boot y front-end en React con Redux.</li>
+                    </ul>
+                    <p class="tags"><span>Java 17</span><span>Spring Boot</span><span>React</span><span>Redux</span><span>MySQL</span></p>
+                    <a class="ext" href="https://github.com/dsanchez-escribano/PA-2324" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                </article>
+                <article class="work-detail" role="tabpanel" id="p-isd" aria-labelledby="t-isd" hidden>
+                    <img src="img/proyectos/isd-2024.jpg" alt="Fragmento de la interfaz del servicio de partidos" width="640" height="360" loading="lazy">
+                    <h3>Venta de entradas para partidos</h3>
+                    <p>Servicio web en capas para publicar partidos, vender entradas y validarlas en la recogida.</p>
+                    <ul>
+                        <li>Alta y búsqueda de partidos por fechas, compra de entradas y consulta por email.</li>
+                        <li>Validación de tarjeta y control de entradas máximas y ya recogidas.</li>
+                        <li>Cliente intercambiable entre REST y Thrift.</li>
+                    </ul>
+                    <p class="tags"><span>Java</span><span>REST</span><span>Thrift</span><span>Maven</span></p>
+                    <a class="ext" href="https://github.com/dsanchez-escribano/isd-2024" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                </article>
+                <article class="work-detail" role="tabpanel" id="p-red" aria-labelledby="t-red" hidden>
+                    <img src="img/proyectos/api-rest-node-redsocial.jpg" alt="Fragmento de las rutas de usuario de la API" width="640" height="360" loading="lazy">
+                    <h3>API de una red social</h3>
+                    <p>Back-end de una red social con autenticación y contenido de usuarios.</p>
+                    <ul>
+                        <li>Registro y login con contraseñas cifradas y tokens JWT.</li>
+                        <li>Perfiles, seguidores y publicaciones con paginación.</li>
+                        <li>Subida de avatares con Multer.</li>
+                    </ul>
+                    <p class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span></p>
+                    <a class="ext" href="https://github.com/dsanchez-escribano/api-rest-node-redSocial" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                </article>
+                <article class="work-detail" role="tabpanel" id="p-blog" aria-labelledby="t-blog" hidden>
+                    <img src="img/proyectos/api-rest-node-blog.jpg" alt="Fragmento de las rutas de artículos de la API" width="640" height="360" loading="lazy">
+                    <h3>API de un blog</h3>
+                    <p>API REST para gestionar los artículos de un blog.</p>
+                    <ul>
+                        <li>Crear, editar, borrar y listar artículos.</li>
+                        <li>Búsqueda por palabra clave.</li>
+                        <li>Subida y servicio de imágenes de cada artículo.</li>
+                    </ul>
+                    <p class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Multer</span></p>
+                    <a class="ext" href="https://github.com/dsanchez-escribano/api-rest-node-blog" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                </article>
+                <article class="work-detail" role="tabpanel" id="p-bda" aria-labelledby="t-bda" hidden>
+                    <img src="img/proyectos/bda_2324.jpg" alt="Fragmento del esquema SQL del proyecto" width="640" height="360" loading="lazy">
+                    <h3>Aplicación sobre PostgreSQL</h3>
+                    <p>Programa en Python conectado a una base de datos PostgreSQL de usuarios, estudios y películas.</p>
+                    <ul>
+                        <li>Esquema relacional con claves, restricciones y validaciones.</li>
+                        <li>Operaciones dentro de transacciones y gestión de errores de la base de datos.</li>
+                    </ul>
+                    <p class="tags"><span>Python</span><span>PostgreSQL</span><span>SQL</span></p>
+                    <a class="ext" href="https://github.com/dsanchez-escribano/BDA_2324" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- 05 Stack -->
+        <section class="sec" id="stack">
+            <h2><span class="n">05</span>Stack</h2>
             <dl class="stack">
                 <div><dt>Back-end</dt><dd>Java, Spring Boot, JPA, APIs REST, OpenAPI, Node.js, Express, C#</dd></div>
                 <div><dt>Front-end</dt><dd>React, Redux, JavaScript, HTML, CSS</dd></div>
                 <div><dt>IA</dt><dd>Agentes, chatbots, NLP, Python</dd></div>
                 <div><dt>Datos y cloud</dt><dd>PostgreSQL, MySQL, MongoDB, AWS</dd></div>
-                <div><dt>Forma de trabajar</dt><dd>Scrum, Kanban, XP, Git</dd></div>
+                <div><dt>Equipo</dt><dd>Scrum, Kanban, XP, Git</dd></div>
+                <div><dt>Idiomas</dt><dd>Español y gallego nativos, inglés B2 (Cambridge)</dd></div>
             </dl>
+        </section>
+
+        <!-- 06 Contacto -->
+        <section class="sec contact" id="contacto">
+            <h2><span class="n">06</span>Contacto</h2>
+            <p class="contact-lead">¿Tienes un puesto en mente? Escríbeme.</p>
+            <button class="copy" id="copy-mail" data-mail="diegoescribano47@gmail.com">
+                <span class="mail">diegoescribano47@gmail.com</span>
+                <span class="copy-hint" id="copy-hint">Clic para copiar</span>
+            </button>
+            <div class="contact-links">
+                <a class="btn primary" href="mailto:diegoescribano47@gmail.com">Enviar email</a>
+                <a class="btn" href="https://www.linkedin.com/in/diego-sanchez-escribano-perez/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="btn" href="https://github.com/dsanchez-escribano" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn" href="Diego_Sanchez-Escribano_Perez_CV.pdf" download="CV_Diego_Sanchez-Escribano.pdf">CV en PDF</a>
+            </div>
         </section>
     </main>
 
-    <!-- Contacto -->
-    <footer class="contact" id="contacto">
-        <p class="contact-req"><span class="method">POST</span>/contacto</p>
-        <h2>¿Hablamos?</h2>
-        <a class="mail" href="mailto:diegoescribano47@gmail.com">diegoescribano47@gmail.com</a>
-        <div class="contact-actions">
-            <a class="btn btn-signal" href="Diego_Sanchez-Escribano_Perez_CV.pdf" download="CV_Diego_Sanchez-Escribano.pdf">Descargar CV</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/diego-sanchez-escribano-perez/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="btn btn-ghost" href="https://github.com/dsanchez-escribano" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-        <p class="legal">© <span id="year">2026</span> Diego Sánchez-Escribano Pérez</p>
+    <footer class="foot">
+        <p>© <span id="year">2026</span> Diego Sánchez-Escribano Pérez</p>
+        <a href="#top">Volver arriba ↑</a>
     </footer>
 
     <script src="script.js"></script>
