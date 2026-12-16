@@ -39,9 +39,11 @@
         <p class="menu-foot">Usa las teclas 1–6 para saltar entre secciones.</p>
     </div>
 
+    <nav class="dots-nav" id="dots-nav" aria-label="Pantallas"></nav>
+
     <main id="main">
         <!-- Portada: terminal -->
-        <section class="hero" id="top">
+        <section class="hero screen" id="top" data-label="Inicio">
             <div class="term" role="img" aria-label="Terminal con la presentación de Diego: desarrollador full-stack en A Coruña, disponible para incorporarse.">
                 <div class="term-bar">
                     <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -67,7 +69,7 @@
         </section>
 
         <!-- 01 Sobre mí -->
-        <section class="sec" id="sobre-mi">
+        <section class="sec screen" id="sobre-mi" data-label="Sobre mí">
             <h2><span class="n">01</span>Sobre mí</h2>
             <div class="about">
                 <div class="about-text">
@@ -96,7 +98,7 @@
         </section>
 
         <!-- 02 Experiencia -->
-        <section class="sec" id="experiencia">
+        <section class="sec screen" id="experiencia" data-label="Experiencia">
             <h2><span class="n">02</span>Experiencia</h2>
             <ol class="timeline">
                 <li>
@@ -127,7 +129,7 @@
         </section>
 
         <!-- 03 Formación -->
-        <section class="sec" id="formacion">
+        <section class="sec screen" id="formacion" data-label="Formación">
             <h2><span class="n">03</span>Formación</h2>
             <ol class="timeline">
                 <li>
@@ -158,21 +160,21 @@
         </section>
 
         <!-- 04 Proyectos -->
-        <section class="sec" id="proyectos">
+        <section class="sec screen" id="proyectos" data-label="Armairo (TFM)">
             <h2><span class="n">04</span>Proyectos</h2>
 
             <article class="featured">
                 <div class="featured-head">
                     <p class="kicker">Trabajo Fin de Máster <span class="live-dot" aria-hidden="true"></span> en curso</p>
                     <h3>Armairo</h3>
-                    <p>Plataforma web de armario virtual inteligente: digitaliza tu ropa, la organiza en varios armarios según dónde esté y te recomienda qué ponerte con inteligencia artificial generativa. Lo defiendo en febrero de 2027.</p>
+                    <p>Armario virtual inteligente: digitaliza tu ropa, la organiza según dónde esté y te recomienda qué ponerte con IA generativa. Defensa en febrero de 2027.</p>
                     <ul>
-                        <li>Varios armarios por ubicación (piso de estudiante, casa familiar) con traslado de prendas entre ellos.</li>
-                        <li>Descripción automática de cada prenda a partir de su foto y visualización del outfit sobre un maniquí, con Gemini en Vertex AI.</li>
-                        <li>Motor de recomendación híbrido: filtra tus prendas, tiene en cuenta ocasión, tiempo (Open-Meteo) e historial de uso, valida la propuesta de la IA y tiene una alternativa propia si el servicio falla.</li>
-                        <li>Planificador de viajes día a día con maleta limitada, registro de uso y fotos cifradas por usuario conforme al RGPD.</li>
+                        <li>Varios armarios por ubicación, con traslado de prendas entre ellos.</li>
+                        <li>Descripción de cada prenda desde su foto y outfit sobre un maniquí, con Gemini.</li>
+                        <li>Recomendaciones según ocasión, tiempo e historial de uso, con alternativa propia si falla la IA.</li>
+                        <li>Planificador de viajes día a día y fotos cifradas por usuario (RGPD).</li>
                     </ul>
-                    <p class="tags"><span>Java 21</span><span>Spring Boot</span><span>OAuth2</span><span>React 19</span><span>Redux Toolkit</span><span>PostgreSQL</span><span>Vertex AI</span><span>Gemini</span><span>Docker</span></p>
+                    <p class="tags"><span>Java 21</span><span>Spring Boot</span><span>React 19</span><span>PostgreSQL</span><span>Vertex AI</span><span>Gemini</span><span>Docker</span></p>
                 </div>
                 <div class="gallery">
                     <img class="gal-main" src="img/proyectos/armairo-recomendar.jpg" alt="Armairo: recomendación de outfit con la previsión del tiempo y el conjunto sobre un maniquí" width="1200" height="668">
@@ -184,7 +186,9 @@
                     <p class="note">Recreación de la interfaz a partir del diseño del proyecto, que está en desarrollo.</p>
                 </div>
             </article>
+        </section>
 
+        <section class="sec screen sec-cont" id="caravaningou" data-label="CaravaningOU (TFG)">
             <article class="featured">
                 <div class="featured-head">
                     <p class="kicker">Trabajo Fin de Grado</p>
@@ -207,8 +211,9 @@
                     <p class="note">Recreación de la interfaz a partir del código del proyecto.</p>
                 </div>
             </article>
+        </section>
 
-
+        <section class="sec screen sec-cont" id="otros-proyectos" data-label="Otros proyectos">
             <h3 class="more-title">Otros proyectos</h3>
             <div class="work">
                 <div class="work-list" role="tablist" aria-label="Otros proyectos" aria-orientation="vertical">
@@ -274,7 +279,7 @@
         </section>
 
         <!-- 05 Stack -->
-        <section class="sec" id="stack">
+        <section class="sec screen" id="stack" data-label="Stack">
             <h2><span class="n">05</span>Stack</h2>
             <dl class="stack">
                 <div><dt>Back-end</dt><dd>Java, Spring Boot, JPA, APIs REST, OpenAPI, Node.js, Express, C#</dd></div>
@@ -287,7 +292,7 @@
         </section>
 
         <!-- 06 Contacto -->
-        <section class="sec contact" id="contacto">
+        <section class="sec contact screen" id="contacto" data-label="Contacto">
             <h2><span class="n">06</span>Contacto</h2>
             <p class="contact-lead">¿Tienes un puesto en mente? Escríbeme.</p>
             <button class="copy" id="copy-mail" data-mail="diegoescribano47@gmail.com">
@@ -300,13 +305,12 @@
                 <a class="btn" href="https://github.com/dsanchez-escribano" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a class="btn" href="Diego_Sanchez-Escribano_Perez_CV.pdf" download="CV_Diego_Sanchez-Escribano.pdf">CV en PDF</a>
             </div>
+            <footer class="foot">
+                <p>© <span id="year">2026</span> Diego Sánchez-Escribano Pérez</p>
+                <a href="#top">Volver arriba ↑</a>
+            </footer>
         </section>
     </main>
-
-    <footer class="foot">
-        <p>© <span id="year">2026</span> Diego Sánchez-Escribano Pérez</p>
-        <a href="#top">Volver arriba ↑</a>
-    </footer>
 
     <script src="script.js"></script>
 </body>

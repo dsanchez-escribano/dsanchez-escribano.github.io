@@ -165,3 +165,29 @@ document.querySelectorAll('.gallery').forEach(gallery => {
 
     [...targets, ...sections].forEach(el => io.observe(el));
 })();
+
+// ---------- Pantallas: puntos de navegación ----------
+(function screenDots() {
+    const nav = document.getElementById('dots-nav');
+    const screens = [...document.querySelectorAll('.screen')];
+    if (!nav || !screens.length) return;
+    const dots = screens.map(sec => {
+        const a = document.createElement('a');
+        a.href = '#' + sec.id;
+        a.setAttribute('aria-label', sec.dataset.label);
+        a.innerHTML = '<span></span>';
+        a.querySelector('span').textContent = sec.dataset.label;
+        nav.appendChild(a);
+        return a;
+    });
+    const setActive = (i) => dots.forEach((d, j) => {
+        d.classList.toggle('on', j === i);
+        if (j === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+    });
+    setActive(0);
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) setActive(screens.indexOf(e.target)); });
+    }, { threshold: 0, rootMargin: '-50% 0px -50% 0px' });
+    screens.forEach(s => io.observe(s));
+})();
