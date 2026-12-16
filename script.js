@@ -100,3 +100,68 @@ document.querySelectorAll('.gallery').forEach(gallery => {
         });
     });
 });
+
+// ---------- Animaciones al hacer scroll ----------
+(function scrollAnimations() {
+    if (reduceMotion || !('IntersectionObserver' in window)) return;
+    document.documentElement.classList.add('anim');
+
+    // Barra de progreso de lectura
+    const bar = document.createElement('div');
+    bar.className = 'progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.prepend(bar);
+    let ticking = false;
+    const updateBar = () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
+        ticking = false;
+    };
+    window.addEventListener('scroll', () => {
+        if (!ticking) { requestAnimationFrame(updateBar); ticking = true; }
+    }, { passive: true });
+    updateBar();
+
+    // Elementos que aparecen, con retraso escalonado dentro de cada grupo
+    const groups = [
+        ['.sec h2', ''],
+        ['.about-text > *', ''],
+        ['.place', 'from-right'],
+        ['.timeline > li', ''],
+        ['.certs li', ''],
+        ['.featured-head', 'from-left'],
+        ['.gallery', 'from-right'],
+        ['.more-title', ''],
+        ['.work-list button', ''],
+        ['.work-detail:not([hidden])', ''],
+        ['.stack div', ''],
+        ['.contact-lead', ''],
+        ['.contact-links .btn', ''],
+    ];
+    const targets = [];
+    groups.forEach(([selector, extra]) => {
+        document.querySelectorAll(selector).forEach((el, i) => {
+            el.classList.add('reveal');
+            if (extra) el.classList.add(extra);
+            el.style.setProperty('--i', Math.min(i, 8));
+            targets.push(el);
+        });
+    });
+    // El email tiene su propia animación
+    const mail = document.querySelector('.copy');
+    if (mail) targets.push(mail);
+    const sections = [...document.querySelectorAll('.sec')];
+
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            el.classList.add('in');
+            const h2 = el.matches('.sec') ? el.querySelector('h2') : null;
+            if (h2) setTimeout(() => h2.classList.add('settled'), 1400);
+            io.unobserve(el);
+        });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+
+    [...targets, ...sections].forEach(el => io.observe(el));
+})();
